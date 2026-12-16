@@ -1,11 +1,11 @@
 # 小熊消防队 · 安卓家庭版
 
-[国内下载 v1.8.2 · 腾讯 CNB](https://cnb.cool/bearfire-family/android/-/releases/download/v1.8.2/BearFire-1.8.2-12.apk) · [手机安装指南](https://fazai100.github.io/bearfire/) · [GitHub 备用下载](https://fazai100.github.io/bearfire/BearFire-1.8.2-12.apk)
+[国内下载 v1.9.0 · 腾讯 CNB](https://cnb.cool/bearfire-family/android/-/releases/download/v1.9.0/BearFire-1.9.0-13.apk) · [手机安装指南](https://fazai100.github.io/bearfire/) · [GitHub 备用下载](https://fazai100.github.io/bearfire/BearFire-1.9.0-13.apk)
 
-洗车先按住水枪，拖着冲，松手停水。车身和两个车轮上的六块大泥巴都能冲掉，细小泥点再用刷子刷。海绵、喷头和毛巾也从工具起手。六个故事减少了重复步骤，推车送装备、小猫结伴回家、全家福做成感谢卡。保留小名、录音、徽章、合影和进度。
+前五个故事跟着声音找对第一步。拿起水带接头、拉动支腿、拖相机找动物，拿稳再看放哪里。重做两套普通话和英文提示，减少句中长停顿。按过的数字不再排队重念，中文说完再听英文。新配乐会在说话时放轻，水流、扣带和快门跟着手上的动作响。保留小名、家人录音、徽章、合影和进度。
 
-已装 1.7.0 的家庭，建议长按游戏首页右上角的小锁，进入家长区，点「在线检查更新」。正常分段升级只需下载约 3.71 MB 安装数据。浏览器下载的是完整包，约 20.39 MB。
+已装 1.8.2 的家庭，建议长按游戏首页右上角的小锁，进入家长区，点「在线检查更新」。正常分段升级只需下载约 6.59 MB 安装数据。浏览器下载的是完整包，约 18.44 MB。
 
 首次安装可用手机浏览器下载，打开 APK 由家长确认安装。已有游戏时请直接覆盖更新，保留原存档。
 
-当前构建号为 12，APK 的 SHA-256 为 `abe86e92e5acc130db1805632a95cd1f55d416525000da982d04748b53632ad2`。
+当前构建号为 13，APK 的 SHA-256 为 `50a4e5dbe638affd7565d5b0ee2c5b1e7cdc904fce96505d5c6b5831ed6e33ea`。
