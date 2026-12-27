@@ -1,6 +1,6 @@
 # 小熊消防队 · 安卓家庭版
 
-[国内下载 v2.0.2 · 腾讯 CNB](https://cnb.cool/bearfire-family/android/-/releases/download/v2.0.2/BearFire-2.0.2-16.apk) · [手机安装指南](https://fazai100.github.io/bearfire/) · [GitHub 备用下载](https://fazai100.github.io/bearfire/BearFire-2.0.2-16.apk)
+[打开游戏下载页](https://fazai100.github.io/bearfire/) · [保存分享海报](https://fazai100.github.io/bearfire/share.jpg) · [国内下载 v2.0.2 · 腾讯 CNB](https://cnb.cool/bearfire-family/android/-/releases/download/v2.0.2/BearFire-2.0.2-16.apk) · [GitHub 备用下载](https://fazai100.github.io/bearfire/BearFire-2.0.2-16.apk)
 
 重做搜救犬找小猫、云梯救援、直升机空中灭火。小熊举起望远镜找人，用对讲机报告位置。吊篮靠窗时能看清孩子，扣好安全钩再关护栏。训练场里小熊双手握枪，白头盔队长用对讲机请队友送水。水柱对准窗火会在窗边溅开，拖过头也能灭火。再转动车顶水炮。洗车先冲泥，放稳肥皂再搓，泡泡从搓过的地方冒出来。绞盘拉动倒木让出通道。精简出发和收尾，集合后点名，更新中英文提示。保留本机小名、录音、徽章和合影。原来的小猫、森林故事从新开头玩，云梯从对应的安全步骤继续。
 
